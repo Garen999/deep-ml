@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:50:11.055Z",
+  "generated_at": "2026-12-25T18:05:12.168Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -113,6 +113,17 @@
       "path": "math/0008-vector-norms-and-linear-independence",
       "first_solved_at": "2026-12-25T17:50:10.175Z",
       "last_pushed_at": "2026-12-25T17:50:10.175Z"
+    },
+    "math:11": {
+      "kind": "math",
+      "id": "11",
+      "title": "Determinants and Trace",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/11",
+      "path": "math/0011-determinants-and-trace",
+      "first_solved_at": "2026-12-25T18:05:10.922Z",
+      "last_pushed_at": "2026-12-25T18:05:10.922Z"
     }
   }
 }
